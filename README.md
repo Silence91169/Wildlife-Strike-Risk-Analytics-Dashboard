@@ -45,19 +45,19 @@ No external programming tools were used to comply with capstone guidelines.
 
 ### Monthly Strike Trend
 
-![Monthly Trend](Documentation/Images/img4.png)
+![Monthly Trend](Images/img4.png)
 
 ---
 
 ### Aircraft Damage by Flight Phase
 
-![Flight Phase Damage](Documentation/Images/img5.png)
+![Flight Phase Damage](Images/img5.png)
 
 ---
 
 ### Annual Incident Trend
 
-![Annual Trend](Documentation/Images/img6.png)
+![Annual Trend](Images/img6.png)
 
 ---
 
@@ -86,22 +86,11 @@ No external programming tools were used to comply with capstone guidelines.
 
 ## 📂 Repository Structure
 
-├── CleanData/
-├── RawData/
-├── Pivot/
-├── Dashboard/
-├── Documentation/
-│ ├── Wildlife_Strike_Risk_Analysis_Report.md
-│ └── Images/
-│ ├── img1.png
-│ ├── img2.png
-│ ├── img3.png
-│ ├── img4.png
-│ ├── img5.png
-│ └── img6.png
-├── Presentation/
-└── README.md
-
+- [Dashboard PDF](Dashboard/Dashboard.pdf)
+- [Analysis report](Documentation/Wildlife%20Strike%20Risk%20Analysis%20Report.txt)
+- [Presentation](PresenTation/DVA_Capstone_G-14.pdf)
+- [Raw data](RawData/) and [cleaned data](CleanData/)
+- [Pivot tables](Piviot/) and [chart images](Images/)
 
 ---
 
